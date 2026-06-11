@@ -1,0 +1,6 @@
+pyTelegramBotAPI>=4.32.0
+pyrogram
+tgcrypto
+python-dotenv
+requests
+groq
